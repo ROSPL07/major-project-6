@@ -1,0 +1,16 @@
+/* Import all CSS modules */
+@import './reset.css';
+@import './layout.css';
+@import './components.css';
+@import './pages.css';
+@import './responsive.css';
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  background-color: var(--bg-color);
+}
